@@ -107,7 +107,7 @@ Wacht met ronde 1 tot de cijfers er zijn. Heeft ze echt niets, zeg dan kort dat 
 
 - **Exclusief btw.** Staan de bedragen inclusief btw, reken ze om en zeg dat je dat deed.
 - **Terugbetalingen en creditnota's** gaan van de omzet af.
-- **Termijnen.** Een product in termijnen telt als één verkoop, in de maand van de eerste betaling, voor de totaalprijs. Termijnen die in het planjaar nog doorlopen, noteer je apart per maand.
+- **Verkoop en omzet.** Omzet staat in de maand van factuur of betaling, net als in de boekhouding. Termijnen staan dus verspreid over de maanden waarin ze zijn betaald. Een verkoop telt één keer, in de maand van aankoop; ook een aankoop in termijnen is één verkoop. Gebruik de omzet voor de cijfers per maand en de winst, en de verkopen bij de beste maand en bij wat ze die maand anders deed. Het cijferrapport werkt al zo: neem de bedragen per maand over zoals ze er staan. Termijnen die in het planjaar nog binnenkomen, noteer je apart per maand.
 - **Abonnementen** (per maand of per jaar) noteer je als aantal lopende klanten per maand. Weet je niet of een product een abonnement is, vraag het.
 - **Productnamen.** Groepeer per product. Zet daarna in een korte tabel welke naam in het systeem bij welk aanbod hoort, met prijs en aantal, en laat haar dat bevestigen.
 - **Omzet buiten het systeem.** Vraag altijd: "Heb je dit jaar ook omzet gehad die hier niet in staat, bijvoorbeeld 1:1-trajecten of losse facturen?" Tel die erbij als ze een bedrag noemt.
