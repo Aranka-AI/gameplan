@@ -1,0 +1,21 @@
+{
+  "name": "aranka-ai",
+  "owner": {
+    "name": "Aranka AI"
+  },
+  "metadata": {
+    "description": "Gameplan als Claude-plugin: in drie gesprekken van je echte cijfers naar je plan op één A4.",
+    "version": "0.1.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "gameplan",
+      "source": "./plugins/gameplan",
+      "description": "Gameplan in drie gesprekken: terugblik en Personal Plan, aanbod en motor met je jaarplan, en je Gameplan op één A4. Eén kernaanbod, één verkoopmotor en een vaste week.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "tags": ["gameplan", "jaarplan", "personal plan", "jaarplanning", "ondernemen"]
+    }
+  ]
+}
