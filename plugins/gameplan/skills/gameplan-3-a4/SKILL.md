@@ -71,7 +71,7 @@ Gebruik het sjabloon `assets/gameplan-a4.html` in de map van deze skill. Maak er
 | `viering` | hoe ze het viert (deel 2) |
 | `eerste_stap` | haar eerste stap deze week |
 
-**Past het niet op één A4?** Het sjabloon meldt dat in de console. Kort dan tekst in: minder woorden per punt, minder punten. Maak de letters nooit kleiner.
+**Past het niet op één A4?** Houd marge: andere lettertypes en browsers maken tekst net langer. Houd je aan deze maxima: "Mijn jaar" 4 punten, de nee-lijst 5 punten van hooguit 6 woorden, de vaste week 5 regels, elke trede van de aanbodladder hooguit 2 regels met korte productnamen. Kort tekst in tot de grafiek minstens 180 pixels hoog is: minder woorden per punt, minder punten. Maak de letters nooit kleiner.
 
 ### Kleuren
 
@@ -84,11 +84,13 @@ Gevonden? Vervang de vijf waarden en zeg in één zin welke kleuren je hebt gebr
 
 ### Opleveren
 
-- Bekijk de pagina voor je hem oplevert (bijvoorbeeld een schermafbeelding van 794 × 1123 pixels): alles op één A4, geen lege blokken, de grafiek leesbaar.
+- Bekijk de pagina voor je hem oplevert (bijvoorbeeld een schermafbeelding van 794 × 1123 pixels): alles op één A4, geen lege blokken, de grafiek leesbaar. Lees de hoogte van de grafiek af (het element met id `grafiek`, attribuut `height`) en kijk of er een waarschuwingsbalk boven de pagina staat: onder de 180 kort je in. Staat Verdana niet in je eigen omgeving, dan zegt de schermafbeelding niets over hoe het bij haar uitvalt.
 - Zijn er artifact-tools, publiceer de pagina dan als artifact en zet de link in je antwoord.
 - Stuur de HTML-pagina ook altijd zelf op (de bestandstool van de sessie, weergave render), zodat ze het Gameplan meteen ziet. Bestandsnaam: `Gameplan [planjaar] - [naam].html`. Printen of opslaan als pdf kan vanuit de browser.
 
 ## Overdrachtsbestand, deel 3
+
+Zeg haar in één zin waarom: dit is de laatste stap, en het overdrachtsbestand is vanaf nu haar jaararchief. Volgend jaar begint stap 1 ermee, zodat ze niet blanco start.
 
 Voeg aan het overdrachtsbestand toe:
 

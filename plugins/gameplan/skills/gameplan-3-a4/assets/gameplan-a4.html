@@ -43,6 +43,8 @@
   .voet { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
   .voet .blok { background: #fff; border-color: var(--donker); }
   .leeg { display: none !important; }
+  .waarschuwing { max-width: 794px; margin: 0 auto 8px; padding: 8px 12px; background: #fff3cd; border: 1px solid #e0b84c; border-radius: 6px; font-size: 12px; }
+  @media print { .waarschuwing { display: none; } }
 </style>
 </head>
 <body>
@@ -133,13 +135,31 @@ ${blok('Aanbodladder met één kernaanbod', vol(a) ? `<div class="ladder">
 </div>`;
 document.getElementById('pagina').innerHTML = html;
 // De grafiek vult de ruimte die over is, zodat de pagina vol is en niets eraf valt.
+// Dit gebeurt opnieuw zodra de lettertypes geladen zijn, want die bepalen hoe lang de tekst uitvalt.
 const pagina = document.getElementById('pagina'), gb = document.getElementById('grafiekblok');
 const ruimte = () => 1123 - 30 - (pagina.lastElementChild.getBoundingClientRect().bottom - pagina.getBoundingClientRect().top);
-if (gb.innerHTML.trim()) {
-  const H = Math.max(100, Math.min(340, 150 + ruimte()));
-  gb.innerHTML = blok('Omzet en winst per maand', grafiek(g.per_maand.omzet, g.per_maand.winst, H));
+function maak() {
+  if (gb.innerHTML.trim()) {
+    gb.innerHTML = blok('Omzet en winst per maand', grafiek(g.per_maand.omzet, g.per_maand.winst, 150));
+    const H = Math.max(100, Math.min(340, 150 + ruimte()));
+    gb.innerHTML = blok('Omzet en winst per maand', grafiek(g.per_maand.omzet, g.per_maand.winst, H));
+  }
+  const gr = document.getElementById('grafiek');
+  const hoogte = gr ? Number(gr.getAttribute('height')) : 999;
+  const oud = document.getElementById('waarschuwing');
+  if (oud) oud.remove();
+  if (ruimte() < 0 || hoogte < 180) {
+    const w = document.createElement('div');
+    w.id = 'waarschuwing'; w.className = 'waarschuwing';
+    w.textContent = ruimte() < 0
+      ? 'Dit Gameplan past niet op één A4. Vraag Claude om de tekst in te korten.'
+      : 'Dit Gameplan staat te vol: op een andere computer kan het van de pagina vallen. Vraag Claude om de tekst in te korten.';
+    document.body.insertBefore(w, pagina);
+    console.warn(w.textContent);
+  }
 }
-if (ruimte() < 0) console.warn('Gameplan past niet op één A4: kort tekst in.');
+maak();
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(maak);
 document.title = `Gameplan ${g.jaar}` + (g.naam ? ` - ${g.naam}` : '');
 </script>
 </body>

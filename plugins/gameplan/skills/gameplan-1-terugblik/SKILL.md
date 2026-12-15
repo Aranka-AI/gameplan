@@ -74,6 +74,9 @@ Kijk ook zelf welke koppelingen er in dit gesprek zijn: tools van Plug&Pay, Mone
 - Het kernaanbod en de motor: wat werkte?
 - De getallenreeks naast de echte cijfers: klopten de aannames?
 - Het groeipad: is jaar 1 gehaald?
+- De scorecard: welke streefgetallen per week werden gehaald?
+- De vaste week: werkte hij, of moet er iets anders?
+- De nee-lijst: hield ze zich eraan, en wat moet er nog bij?
 
 ## Stap 0: de cijfers van het terugblikjaar
 
