@@ -113,3 +113,7 @@ Stuur het hele overdrachtsbestand opnieuw op.
 Zeg kort wat er gemaakt is, elk met één regel: het Gameplan op één A4 (met de link, als die er is) en het bijgewerkte overdrachtsbestand. Noem de aannames die er zijn gebruikt. Vraag of er iets moet worden aangepast.
 
 Zeg dat ze het Gameplan, het jaarplan, het Personal Plan en het overdrachtsbestand in haar Claude-project "Gameplan" laat staan. Volgend jaar begint stap 1 dan met haar eigen plan in plaats van blanco.
+
+Sluit af met deze tekst, letterlijk, met "Vul dan deze typeform in" als klikbare link naar het formulier:
+
+"Wil je met Aranka naar jouw 2027 Gameplan kijken? [Vul dan deze typeform in](https://form.typeform.com/to/hnKYG98e). Is het een match, dan krijg je een Deep Dive van 30 minuten met haar. Daarin legt ze de 3 plekken bloot waar jouw winst nu weglekt."
