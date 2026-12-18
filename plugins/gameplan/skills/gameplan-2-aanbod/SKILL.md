@@ -42,7 +42,13 @@ Begin met wat ze uit het terugblikjaar meeneemt (deel 1) en vraag alleen wat nog
 
 Prijzen die ze niet weet, zoek je eerst op in deel 1.
 
-**Rekenprijs.** Staat in deel 1 een gemiddeld betaald bedrag dat lager ligt dan de prijs (door kortingen of acties), vraag dan: "Je prijs is [prijs], gemiddeld betaalden klanten [bedrag]. Met welk bedrag rekenen we?" Reken met haar keuze.
+**Rekenprijs.** Reken met wat klanten echt betalen, niet met de volle prijs. Wie regelmatig korting geeft of acties draait, haalt de volle prijs bijna nooit, en dan klopt het jaarplan niet. Bepaal per product de rekenprijs:
+
+1. **Staat in deel 1 een gemiddeld betaald bedrag dat lager ligt dan de prijs:** adviseer het gemiddelde. Vraag er wel bij of de prijs in het afgelopen jaar of voor het planjaar omhoog is gegaan: "Je prijs is [prijs], gemiddeld betaalden klanten [bedrag]. Ik raad aan met [bedrag] te rekenen, want dat is wat er echt binnenkwam. Is je prijs dit jaar verhoogd? Dan is het gemiddelde te laag." Is de prijs verhoogd, adviseer dan de nieuwe prijs min de korting die ze gewoonlijk geeft. Bijvoorbeeld: nieuwe prijs €1.997, bij acties meestal €1.497, dan reken je met €1.497. Geeft ze geen korting meer, reken dan met de nieuwe prijs.
+2. **Staat er geen gemiddelde in deel 1** (geen cijferrapport, of het product staat er niet in): vraag "Verkoop je [product] weleens met korting of in een actie? Voor welke prijs dan, en hoe vaak?" Verkoopt ze het vaker met korting dan zonder, adviseer dan de actieprijs.
+3. **Geen korting, geen acties:** reken met de prijs.
+
+Zeg in één zin welke rekenprijs je adviseert en waarom. Wijkt ze ervan af, reken dan met haar keuze.
 
 **Check:** noemt ze meer dan één kernaanbod, vraag dan: "Welke van deze levert je het meeste geld op met de minste moeite? Dat is je kernaanbod voor [planjaar]. De rest zet je erop als het kernaanbod loopt." Gebruik daarbij wat ze in stap 1 het leukst vond om te verkopen. Er komt precies één kernaanbod uit. Andere aanbiedingen krijgen een duidelijke rol: instap, downsell, upsell of premium.
 
@@ -97,7 +103,7 @@ Noemt ze één totaalbedrag, neem dat over als kosten per maand en vraag niet ve
 ## Rekenen en checken
 
 Reken per maand uit:
-- omzet = (aantal × prijs) per product. Bij maandbedragen of termijnen: aantal = het aantal klanten dat die maand een termijn betaalt; tel nieuwe en lopende klanten op. Termijnen uit het terugblikjaar die doorlopen (deel 1) tellen mee;
+- omzet = (aantal × rekenprijs) per product. Bij maandbedragen of termijnen: aantal = het aantal klanten dat die maand een termijn betaalt; tel nieuwe en lopende klanten op. Termijnen uit het terugblikjaar die doorlopen (deel 1) tellen mee;
 - kosten = alle maandkosten plus ads plus eenmalige kosten in die maand;
 - winst = omzet min kosten.
 
@@ -127,7 +133,7 @@ python3 scripts/vul_jaarplan.py gegevens.json "Jaarplan [planjaar] - [naam].xlsx
 
 Het script en het template (`assets/jaarplan-template.xlsx`) staan in de map van deze skill. In de uitleg bovenin het script staat hoe de JSON eruitziet. Het template is het jaarplan van Aranka in Business: maak het nooit na en verander de opmaak niet.
 
-- **Producten:** elk product één keer, met categorie (gratis, instap, kern, premium of extra). Doorlopende termijnen en abonnementen uit het terugblikjaar gaan in "extra", met het termijnbedrag als prijs en in de opmerking de totaalprijs en het aantal termijnen. Gestopte producten staan er niet in. Per categorie passen maximaal 5 producten.
+- **Producten:** elk product één keer, met categorie (gratis, instap, kern, premium of extra). Doorlopende termijnen en abonnementen uit het terugblikjaar gaan in "extra", met het termijnbedrag als prijs en in de opmerking de totaalprijs en het aantal termijnen. Als prijs vul je de rekenprijs in; wijkt die af van de gewone prijs, zet de gewone prijs dan in de opmerking. Gestopte producten staan er niet in. Per categorie passen maximaal 5 producten.
 - **Gratis producten:** het verwachte aantal aanmeldingen per jaar bij `aantal_jaar`.
 - **Opmerking:** waar je met een aanname of voorstel rekende, schrijf je "aanname: ..." of "voorstel: ...".
 - **Begroting:** per maand het afgesproken aantal per betaald product. In de realisatie blijft alles leeg; die vult ze zelf in de loop van het jaar.
@@ -148,7 +154,7 @@ Voeg aan het overdrachtsbestand toe:
 - Instap: [naam, prijs] · ...
 - Kernaanbod: [naam, prijs, looptijd, capaciteit] · ...
 - Upsell of premium: [naam, prijs] · ...
-- Rekenprijs kernaanbod: ...
+- Rekenprijs per product: [product · rekenprijs · gemiddelde, actieprijs of prijs] · ...
 
 ### Verkoopmotor
 - Motor: ... / Hoe vaak: ...
